@@ -1,0 +1,141 @@
+html {
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.8px;
+  min-height: 100vh;
+  color: #fbddff;
+  background-image: url("./Pomodoro.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.background-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45); 
+  z-index: 0;
+}
+
+.app-container {
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  margin: 0 auto 10px auto;
+  color: #fbddff;
+}
+
+p {
+  margin: 0;
+}
+
+.app-message {
+  height: 20px;
+  margin: 10px auto 20px auto;
+  font-family: "Quicksand", sans-serif;
+  font-size: 78%;
+  font-weight: 550;
+}
+
+.app-container {
+  width: 250px;
+  height: 420px;
+  margin: 40px auto;
+  text-align: center;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.app-circle {
+  position: relative;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+}
+
+.circle-shape {
+  pointer-events: none;
+}
+
+.semi-circle {
+  position: absolute;
+  width: 100px;
+  height: 200px;
+  box-sizing: border-box;
+  border: solid 6px;
+}
+
+.left-side {
+  top: 0;
+  left: 0;
+  transform-origin: right center;
+  transform: rotate(0deg);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-right: none;
+  z-index: 1;
+}
+
+.right-side {
+  top: 0;
+  left: 100px;
+  transform-origin: left center;
+  transform: rotate(0deg);
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-left: none;
+}
+
+.circle {
+  border-color: #c281d8;
+}
+
+.circle-mask {
+  border-color: #e0a7e8;
+}
+
+.app-counter-box {
+  font-family: "Cookie", monospace;
+  font-size: 260%;
+  position: relative;
+  top: 50px;
+  color: #fbddff;
+  letter-spacing: 3px
+}
+
+button {
+  position: relative;
+  top: 50px;
+  font-size: 105%;
+  font-family: "Quicksand", cursive;
+  letter-spacing: 1px;
+  border: none;
+  background: none;
+  outline: none;
+  color: #fbddff;
+  font-weight: 600;
+}
+
+button:hover {
+  color: #c188ca;
+}
+
+.motivate {
+    color: #fbddff;
+    font-weight: 350;
+    text-shadow: 1px 1px 4px rgba(33, 33, 33, 0.6);
+    text-align: center;
+    font-family: "Cookie", cursive;
+    font-size: 135%;
+}
+
+h1, .app-counter-box {
+  text-shadow: 1px 1px 4px rgba(33, 33, 33, 0.6);
+}
